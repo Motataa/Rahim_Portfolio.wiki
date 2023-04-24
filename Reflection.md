@@ -1,10 +1,9 @@
-# CS 4395.001
-# Motalib Rahim
-# Mxr170012
-# Dr. Karen Mazidi
-# Portfolio: Wrapping up the portfolio
-## Reflection
-
+### CS 4395.001
+### Motalib Rahim
+### Mxr170012
+### Dr. Karen Mazidi
+### Portfolio: Wrapping up the portfolio
+Reflection
 The course is known as Human Language Technology. At this point I am more aware of
 how communication or interaction with technology may take place with ease. The process may
 be complex, but it is much simpler when working with NLP (Natural Language Processing).
