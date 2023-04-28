@@ -2,7 +2,7 @@
 
 ## SUMMARY :
 
-  As mentioned in the reflection page of the details of knowledge and experience about the course and NLP. NLP (natural language processing) is a useful tool that has been used throughout the course. Wherever there’s a hindrance for technology to understand and perhaps generate the human language, NLP can be very useful. NLP has two components NLU (natural language understanding) and NLG (natural language generation). It's process is more focused on the machine learning and deep learning. NLP techniques have contributed massively to technology like chatbots, which was one of our main projects. To this day these technologies are trending. A lot more can be done or developed and that is what interests me. I hope to contribute to what is already there or perhaps develop something unique. Uniqueness is important in this popular field but as said there is still room for more improvements. 
+As mentioned in the reflection page of the details of knowledge and experience about the course and NLP. NLP (natural language processing) is a useful tool that has been used throughout the course. Wherever there’s a hindrance for technology to understand and perhaps generate the human language, NLP can be very useful. NLP has two components NLU (natural language understanding) and NLG (natural language generation). It's process is more focused on the machine learning and deep learning. NLP techniques have contributed massively to technology like chatbots, which was one of our main projects. To this day these technologies are trending. A lot more can be done or developed and that is what interests me. I hope to contribute to what is already there or perhaps develop something unique. Uniqueness is important in this popular field but as said there is still room for more improvements. 
 
 ## 1. Portfolio Component 0
 Overview of NLP : https://github.com/Motataa/Rahim_Portfolio/blob/main/PortfolioComponent0_mxr170012.pdf
@@ -50,4 +50,5 @@ Portfolio 10: https://github.com/Motataa/Rahim_Portfolio/blob/main/Portfolio%201
 ## 12. Portfolio Assignment 11 : Wrapping up the Portfolio
 Reflection -
 Page: https://github.com/Motataa/Rahim_Portfolio/wiki/Reflection
+
 file: https://github.com/Motataa/Rahim_Portfolio/blob/main/Reflection_mxr170012.pdf
